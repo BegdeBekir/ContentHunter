@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1122" height="708" viewBox="0 0 1122 708" role="img" aria-label="contenthunter — web lab">
+<rect width="1122" height="708" rx="10" fill="#0d1117"/>
+<rect width="1122" height="30" rx="10" fill="#161b22"/><rect y="20" width="1122" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="561" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">contenthunter — web lab</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">contenthunter http://leaky.lab.test http://juice.lab.test:3000 --endpoints-out endpoints.txt</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">URL                                                  KIND            STATUS  DETAIL</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">---------------------------------------------------  --------------  ------  ------------------------------------------------------------</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">http://leaky.lab.test/.git/HEAD                      git             200     Git repository exposed</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">http://leaky.lab.test/.git/config                    git             200     Git repository exposed</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">http://leaky.lab.test/.env                           env             200     Environment file (.env) exposed; 1 secret(s): credential in…</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">http://leaky.lab.test/backup.sql                     dump            200     Database dump exposed</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">http://leaky.lab.test/about.php.bak                  backup-variant  200     Backup copy of a page</tspan></text>
+<text x="20" y="215"><tspan fill="#c9d1d9">/api/v1/users                                        endpoint                from /static/app.js</tspan></text>
+<text x="20" y="233"><tspan fill="#c9d1d9">/api/v2/orders?id=1                                  endpoint                from /static/app.js</tspan></text>
+<text x="20" y="251"><tspan fill="#c9d1d9">/login                                               endpoint                from /</tspan></text>
+<text x="20" y="269"><tspan fill="#c9d1d9">/login                                               form                    POST form on http://leaky.lab.test/</tspan></text>
+<text x="20" y="287"><tspan fill="#c9d1d9">http://juice.lab.test:3000/.well-known/security.txt  securitytxt     200     security.txt present</tspan></text>
+<text x="20" y="305"><tspan fill="#c9d1d9">http://juice.lab.test:3000/robots.txt                robots          200     robots.txt</tspan></text>
+<text x="20" y="323"><tspan fill="#c9d1d9">http://juice.lab.test:3000/ftp/                      listing         200     Directory listing; 4 sensitive file(s)</tspan></text>
+<text x="20" y="341"><tspan fill="#c9d1d9">http://juice.lab.test:3000/metrics                   metrics         200     Prometheus metrics exposed</tspan></text>
+<text x="20" y="359"><tspan fill="#c9d1d9">/2fa/enter                                           endpoint                from /main.js</tspan></text>
+<text x="20" y="377"><tspan fill="#c9d1d9">/about                                               endpoint                from /main.js</tspan></text>
+<text x="20" y="395"><tspan fill="#484f58" font-style="italic">… 87 more row(s)</tspan></text>
+<text x="20" y="431"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET               FINDING</tspan></text>
+<text x="20" y="449"><tspan fill="#484f58">--------  -------------------  -------------------------------------------------------------------------------------------</tspan></text>
+<text x="20" y="467"><tspan fill="#ff5c5c" font-weight="bold">CRITICAL</tspan><tspan fill="#c9d1d9">  leaky.lab.test:80    Environment file (.env) exposed: http://leaky.lab.test/.env</tspan></text>
+<text x="20" y="485"><tspan fill="#ff5c5c" font-weight="bold">CRITICAL</tspan><tspan fill="#c9d1d9">  leaky.lab.test:80    Database dump exposed: http://leaky.lab.test/backup.sql</tspan></text>
+<text x="20" y="503"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      juice.lab.test:3000  Directory listing: http://juice.lab.test:3000/ftp/</tspan></text>
+<text x="20" y="521"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      leaky.lab.test:80    Git repository exposed: http://leaky.lab.test/.git/HEAD</tspan></text>
+<text x="20" y="539"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      leaky.lab.test:80    Git repository exposed: http://leaky.lab.test/.git/config</tspan></text>
+<text x="20" y="557"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      leaky.lab.test:80    Backup copy of a page: http://leaky.lab.test/about.php.bak</tspan></text>
+<text x="20" y="575"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      leaky.lab.test:80    AWS access key id in app.js</tspan></text>
+<text x="20" y="593"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    juice.lab.test:3000  Prometheus metrics exposed: http://juice.lab.test:3000/metrics</tspan></text>
+<text x="20" y="611"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       leaky.lab.test:80    1 JavaScript source map(s) downloadable</tspan></text>
+<text x="20" y="629"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       leaky.lab.test:80    1 internal host name(s) / address(es) in client-side code</tspan></text>
+<text x="20" y="647"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       leaky.lab.test:80    1 HTML comment(s) mention credentials or internals</tspan></text>
+<text x="20" y="665"><tspan fill="#8b949e" font-weight="bold">INFO</tspan><tspan fill="#c9d1d9">      juice.lab.test:3000  http://juice.lab.test:3000: 1 page(s), 7 script(s), 89 endpoint(s) (47 API-like), 0 form(s)</tspan></text>
+<text x="20" y="683"><tspan fill="#8b949e" font-weight="bold">INFO</tspan><tspan fill="#c9d1d9">      leaky.lab.test:80    http://leaky.lab.test: 3 page(s), 1 script(s), 3 endpoint(s) (3 API-like), 1 form(s)</tspan></text>
+</g>
+</svg>

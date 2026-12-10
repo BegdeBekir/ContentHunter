@@ -4,6 +4,10 @@
 
 **Finds what a web application exposes beyond its pages: the .git folder, the .env file, the forgotten dump, the backup copy of a PHP file, the AWS key in the JavaScript bundle and the API endpoints it calls.**
 
+![ContentHunter — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 ContentHunter combines three things testers usually run separately:
 
 * **crawl** — a same-site crawl (`--depth`, `--max-pages`) that collects links, forms and scripts; URLs from URLHarvest
