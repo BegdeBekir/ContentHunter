@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contenthunter"
+version = "1.0.0"
+description = "Finds what a web application exposes beyond its pages: the .git folder, the .env file, the forgotten dump, the backup copy of a PHP file, the AWS key in the JavaScript bundle and the API endpoints it calls."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "web-security", "content-discovery", "javascript-analysis", "secrets", "bug-bounty"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/ContentHunter"
+Issues = "https://github.com/BegdeBekir/ContentHunter/issues"
+
+[project.scripts]
+contenthunter = "contenthunter.cli:main"
+
+[tool.setuptools]
+packages = ["contenthunter"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
